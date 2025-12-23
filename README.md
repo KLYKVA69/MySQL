@@ -1,5 +1,5 @@
 # 🐬 MySQL 
 
 Запросы MySQL, которые я использовала для изучения:
-1) <a href="https://docs.google.com/spreadsheets/d/1vL0rFYgx-3FpFhJ_Nrg3_MMGrKSAVfe-ZaIBgRwG988/edit?usp=sharing">SELECT</a>
-2) <a href="https://docs.google.com/spreadsheets/d/1QNCqDQI_lu59n-7kCyP7pliN4MlGh3zJgLIWY1Qjro8/edit?usp=sharing">JOIN </a>
+☘️ <a href="https://docs.google.com/spreadsheets/d/1vL0rFYgx-3FpFhJ_Nrg3_MMGrKSAVfe-ZaIBgRwG988/edit?usp=sharing">SELECT</a>
+🍃 <a href="https://docs.google.com/spreadsheets/d/1QNCqDQI_lu59n-7kCyP7pliN4MlGh3zJgLIWY1Qjro8/edit?usp=sharing">JOIN </a>
